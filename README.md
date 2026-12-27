@@ -5,7 +5,7 @@
 ## 目录结构
 
 ```
-deep-learning/
+ruanjian/
 ├── labs/            # 按周次/实验编号存放实验代码
 │   ├── lab01/
 │   ├── lab02/
