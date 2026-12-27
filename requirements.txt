@@ -1,0 +1,30 @@
+# 深度学习基础依赖
+# 安装：pip install -r requirements.txt
+
+# 深度学习框架
+torch
+torchvision
+torchaudio
+
+# 数值与数据处理
+numpy
+pandas
+scipy
+
+# 可视化
+matplotlib
+seaborn
+
+# 机器学习工具
+scikit-learn
+
+# 交互式环境
+jupyter
+notebook
+
+# 图像处理
+opencv-python
+pillow
+
+# 训练辅助
+tqdm
